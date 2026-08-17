@@ -1,0 +1,31 @@
+ConfigStore.cs
+  s_9e5166974c7618::t_aff243acb6df9c 1-40
+DshService.cs
+  s_9e5166974c7618::t_fcc2126c1fc916 1-341
+PortDialog.cs
+  s_9e5166974c7618::t_673603a6ca87f3 1-57
+Program.cs
+  s_9e5166974c7618::t_ad5fc6b319d0fb 1-24
+ServiceConfig.cs
+  s_9e5166974c7618::t_4bfaba870de537 1-12
+TrayApplicationContext.cs
+  s_9e5166974c7618::t_f4f168c4f2ef68 1-341
+dsh-service-tray.csproj
+  s_9e5166974c7618::t_39dd902930a452 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "7efeac95efbe559bf06afe729f131f7ff7271fe5",
+  "prompts": {},
+  "sessions": {
+    "s_9e5166974c7618": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ff1b76ea6ffe3vIkV1BtetFVzR",
+        "model": "unknown"
+      },
+      "human_author": "zt11822 <zt11822@eminxing.com>"
+    }
+  }
+}
