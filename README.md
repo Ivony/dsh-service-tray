@@ -1,5 +1,7 @@
 # dsh-service-tray
 
+> **Merged**: this project has been merged into [service-tray-ng](https://github.com/Ivony/service-tray-ng), which manages OpenCode and Dsh from a single tray with one icon per service. This repository is kept for reference only.
+
 Windows system tray application for managing the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) Web UI server.
 
 Forked from [opencode-service-tray](https://github.com/Ivony/opencode-service-tray) and adapted for `dsh`.
