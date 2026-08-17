@@ -1,0 +1,19 @@
+README.md
+  s_9e5166974c7618::t_f805de8bd70f8c 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "b8db14da1e5eef172e6abf5245ae48d759350c93",
+  "prompts": {},
+  "sessions": {
+    "s_9e5166974c7618": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ff1b76ea6ffe3vIkV1BtetFVzR",
+        "model": "unknown"
+      },
+      "human_author": "zt11822 <zt11822@eminxing.com>"
+    }
+  }
+}
